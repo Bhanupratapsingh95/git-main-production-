@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 this is the QA envirnment
+=======
+tis is the Development  envirnment 
+>>>>>>> dev
