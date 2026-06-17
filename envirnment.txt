@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 this is uat envirnment 
+=======
+this is the QA envirnment
+>>>>>>> qa
